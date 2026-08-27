@@ -3,18 +3,6 @@
 <!--
 **Shrishti9696/Shrishti9696** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-<h1 align="center"> I'm Shrishti Yadav </h1>
-<h3 align="center">AI Full Stack Engineer | Building AI-Integrated Products</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=AI+Engineer;Full+Stack+Developer;Prompt+Engineer;Building+real+AI+products&font=Fira%20Code&center=true&width=440&height=45&color=0D7377&vCenter=true&size=22" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://YOUR_PORTFOLIO_URL.com"><img src="https://img.shields.io/badge/Portfolio-0D7377?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-</p>
 
 ---
 
@@ -64,17 +52,6 @@ Built with Google Antigravity, combining Gemini 3 (via Google AI Studio's free A
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
-<p align="center"><i>Open to AI Engineering, Full Stack, and Prompt Engineering roles — let's connect!</i></p>
 
 
 Here are some ideas to get you started:
